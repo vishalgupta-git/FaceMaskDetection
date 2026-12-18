@@ -96,5 +96,5 @@ Feel free to open issues or submit pull requests if you have suggestions for imp
 
 ## 📜 License
 
-This project is open-source and available under the MIT License.
+The [MIT License](LICENSE) covers my code. The YOLOv8 face weights and the Ultralytics library keep their own licences.
 
