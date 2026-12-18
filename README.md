@@ -1,6 +1,3 @@
-
----
-
 # 😷 Face Mask Detection System (YOLOv8 + Custom CNN)
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
@@ -50,13 +47,13 @@ The model was trained on the [Face Mask Dataset](https://www.kaggle.com/datasets
 1.  **Clone the repository:**
 
     ```bash
-    git clone https://github.com/vishalgupta-git/face-mask-detection.git
-    cd face-mask-detection
+    git clone https://github.com/vishalgupta-git/FaceMaskDetection.git
+    cd FaceMaskDetection
     ```
 
 2.  **Install dependencies:**
     ```bash
-    pip install -r reqirements.txt
+    pip install -r requirements.txt
     ```
 
 3.  **Setup Kaggle API (For Training):**
